@@ -56,7 +56,7 @@ export const mockCoupons: Coupon[] = [
   {
     id: '1',
     title: '₹500 OFF on Food Orders',
-    description: 'Get ₹50 off on orders above ₹200. Valid for all restaurants.',
+    description: 'Get ₹900 off on orders above ₹6000. Valid for all restaurants.',
     platform: platforms[2], // Swiggy
     originalValue: 500,
     sellingPrice: 350,
