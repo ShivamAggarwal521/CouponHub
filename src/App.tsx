@@ -5,7 +5,7 @@ import Header from './components/Header';
 import Footer from './components/Footer';
 import Home from './pages/Home';
 import Browse from './pages/Browse';
-import Auth from './pages/Auth';
+// import Auth from './pages/Auth';
 import SellCoupon from './pages/SellCoupon';
 import HowItWorks from './pages/HowItWorks';
 import SafetyGuidelines from './pages/SafetyGuidelines';
@@ -28,8 +28,8 @@ function App() {
               <Route path="/about" element={<About />} />
               <Route path="/safety" element={<SafetyGuidelines />} />
               <Route path="/faq" element={<FAQ />} />
-              <Route path="/login" element={<Auth />} />
-              <Route path="/register" element={<Auth />} />
+              {/* <Route path="/login" element={<Auth />} /> */}
+              {/* <Route path="/register" element={<Auth />} /> */}
               {/* Add more routes as needed */}
             </Routes>
           </main>
