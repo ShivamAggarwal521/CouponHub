@@ -10,6 +10,7 @@ import SellCoupon from './pages/SellCoupon';
 import HowItWorks from './pages/HowItWorks';
 import SafetyGuidelines from './pages/SafetyGuidelines';
 import FAQ from './pages/FAQ';
+import About from './pages/About';
 
 
 function App() {
@@ -24,6 +25,7 @@ function App() {
               <Route path="/browse" element={<Browse />} />
               <Route path="/sell" element={<SellCoupon />} />
               <Route path="/how-it-works" element={<HowItWorks />} />
+              <Route path="/about" element={<About />} />
               <Route path="/safety" element={<SafetyGuidelines />} />
               <Route path="/faq" element={<FAQ />} />
               <Route path="/login" element={<Auth />} />

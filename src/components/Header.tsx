@@ -55,6 +55,14 @@ const Header: React.FC = () => {
             >
               How It Works
             </Link>
+            <Link
+              to="/about"
+              className={`font-medium transition-colors hover:text-blue-600 ${
+                isActive('/about') ? 'text-blue-600' : 'text-gray-700'
+              }`}
+            >
+              About
+            </Link>
           </nav>
 
           {/* User Menu & Actions */}
@@ -151,6 +159,13 @@ const Header: React.FC = () => {
                 onClick={() => setIsMenuOpen(false)}
               >
                 How It Works
+              </Link>
+              <Link
+                to="/about"
+                className="text-gray-700 hover:text-blue-600 font-medium"
+                onClick={() => setIsMenuOpen(false)}
+              >
+                About
               </Link>
               
               {isAuthenticated ? (
